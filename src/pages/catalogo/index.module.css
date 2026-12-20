@@ -1,0 +1,179 @@
+/* Container principal da página */
+.containermain {
+  background-color: #f4f6fa;
+  min-height: 100vh;
+  padding: 28px 40px 48px;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #1e2433;
+  box-sizing: border-box;
+}
+
+/* =========================
+   DIV 1: Breadcrumb e Títulos
+   ========================= */
+.containermaindiv1 {
+  max-width: 1200px;
+  margin: 0 auto 24px;
+}
+
+.containermaindiv1breadcrumb {
+  display: inline-block;
+  font-size: 12px;
+  color: #7b8498;
+  margin-bottom: 10px;
+}
+
+.containermaindiv1titulo {
+  font-size: 32px;
+  font-weight: 700;
+  color: #182033;
+  margin: 0 0 8px;
+  letter-spacing: -0.5px;
+}
+
+.containermaindiv1subtitulo {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* =========================
+   DIV 2: Área de Busca + Filtros + Jogos
+   ========================= */
+.containermaindiv2 {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Barra superior: Pesquisa e Ordenação */
+.containermaindiv2div1 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.containermaindiv2div1pesquisa {
+  flex: 1;
+  height: 44px;
+  padding: 0 16px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #334155;
+  outline: none;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+  transition: border-color 0.2s;
+}
+
+.containermaindiv2div1pesquisa::placeholder {
+  color: #94a3b8;
+}
+
+.containermaindiv2div1pesquisa:focus {
+  border-color: #94a3b8;
+}
+
+.containermaindiv2div1ordenacao {
+  width: 240px;
+  height: 44px;
+  padding: 0 14px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #334155;
+  outline: none;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+/* Área inferior: Filtros (esquerda) + Grid de Jogos (direita) */
+.containermaindiv2div2 {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+/* Coluna da esquerda: Painel de Filtros */
+.containermaindiv2div2esquerda {
+  width: 220px;
+  flex-shrink: 0;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.containermaindiv2div2esquerdatitulo {
+  font-size: 16px;
+  font-weight: 700;
+  color: #182033;
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #edf1f7;
+}
+
+/* Coluna da direita: Grade de Cards */
+.containermaindiv2div2direita {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* =========================
+   DIV 3: Mensagem final
+   ========================= */
+.containermaindiv3 {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  text-align: center;
+}
+
+.containermaindiv3mensagem {
+  font-size: 13px;
+  color: #7b8498;
+  margin: 0;
+}
+
+/* =========================
+   Responsividade básica
+   ========================= */
+@media (max-width: 1024px) {
+  .containermaindiv2div2direita {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .containermain {
+    padding: 20px 16px 36px;
+  }
+
+  .containermaindiv2div1 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .containermaindiv2div1ordenacao {
+    width: 100%;
+  }
+
+  .containermaindiv2div2 {
+    flex-direction: column;
+  }
+
+  .containermaindiv2div2esquerda {
+    width: 100%;
+  }
+
+  .containermaindiv2div2direita {
+    grid-template-columns: 1fr;
+  }
+}

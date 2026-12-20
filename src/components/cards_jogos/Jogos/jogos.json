@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "titulo": "Super Mario World",
+    "console": "SNES",
+    "ano": 1990,
+    "estado": "Muito bom",
+    "testado": true,
+    "precoComprar": 180,
+    "precoAluguelDia": 12,
+    "imagem": "imgs/Super Mario World.png"
+  },
+  {
+    "id": 2,
+    "titulo": "Sonic the Hedgehog",
+    "console": "Mega Drive",
+    "ano": 1991,
+    "estado": "Muito bom",
+    "testado": true,
+    "precoComprar": 150,
+    "precoAluguelDia": 10,
+    "imagem": "imgs/Sonic the Hedgehog.png"
+  },
+  {
+    "id": 3,
+    "titulo": "Crash Bandicoot",
+    "console": "PS1",
+    "ano": 1996,
+    "estado": "Bom",
+    "testado": true,
+    "precoComprar": 120,
+    "precoAluguelDia": 8,
+    "imagem": "imgs/Crash Bandicoot.png"
+  },
+  {
+    "id": 4,
+    "titulo": "The Legend of Zelda",
+    "console": "NES",
+    "ano": 1986,
+    "estado": "Muito bom",
+    "testado": true,
+    "precoComprar": 240,
+    "precoAluguelDia": 15,
+    "imagem": "imgs/A Link to the Past.png"
+  },
+  {
+    "id": 5,
+    "titulo": "The Legend of Zelda: A Link to the Past",
+    "console": "SNES",
+    "ano": 1991,
+    "estado": "Excelente",
+    "testado": true,
+    "precoComprar": 250,
+    "precoAluguelDia": 16,
+    "imagem": "imgs/The Legend of Zelda.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Donkey Kong Country",
+    "console": "SNES",
+    "ano": 1994,
+    "estado": "Muito bom",
+    "testado": true,
+    "precoComprar": 190,
+    "precoAluguelDia": 13,
+    "imagem": "imgs/Donkey Kong Country.png"
+  },
+  {
+    "id": 7,
+    "titulo": "Super Metroid",
+    "console": "SNES",
+    "ano": 1994,
+    "estado": "Excelente",
+    "testado": true,
+    "precoComprar": 290,
+    "precoAluguelDia": 18,
+    "imagem": ""
+  },
+  {
+    "id": 8,
+    "titulo": "Chrono Trigger",
+    "console": "SNES",
+    "ano": 1995,
+    "estado": "Excelente",
+    "testado": true,
+    "precoComprar": 380,
+    "precoAluguelDia": 22,
+    "imagem": ""
+  },
+  {
+    "id": 9,
+    "titulo": "Street Fighter II",
+    "console": "SNES",
+    "ano": 1992,
+    "estado": "Bom",
+    "testado": true,
+    "precoComprar": 140,
+    "precoAluguelDia": 9,
+    "imagem": ""
+  },
+  {
+    "id": 10,
+    "titulo": "Super Mario 64",
+    "console": "N64",
+    "ano": 1996,
+    "estado": "Muito bom",
+    "testado": true,
+    "precoComprar": 220,
+    "precoAluguelDia": 14,
+    "imagem": ""
+  }
+]

@@ -1,0 +1,167 @@
+/* Importando fontes retrô / geométricas parecidas com a imagem */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+.heardercontainer {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  font-family: 'Inter', sans-serif;
+}
+
+/* =========================================
+   BARRA SUPERIOR (TOPBAR CINZA CLARA)
+   ========================================= */
+.heardercontainerdiv1 {
+  background-color: #ececf1;
+  padding: 8px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Space Mono', monospace; /* Fonte estilo pixel/retrô */
+  font-size: 11px;
+  color: #4b5563;
+}
+
+.heardercontainerdiv1navul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 24px;
+}
+
+.heardercontainerdiv1navli a {
+  text-decoration: none;
+  color: #4b5563;
+  text-transform: capitalize; /* Deixa "Games Retrô", "Arquivo", etc. como na foto */
+  transition: color 0.2s ease;
+}
+
+.heardercontainerdiv1navli a:hover {
+  color: #111827;
+}
+
+.heardercontainerdiv1h1 {
+  margin: 0;
+  color: #6b7280;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================
+   BARRA PRINCIPAL (LOGO, MENU E BOTÕES)
+   ========================================= */
+.heardercontainerdiv2 {
+  padding: 18px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Logo */
+.heardercontainerdiv2linklogo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #262938;
+}
+
+.heardercontainerdiv2linklogoimg {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.heardercontainerdiv2linklogospan {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-transform: capitalize; /* "Games Retrô" */
+}
+
+/* Navegação Central */
+.heardercontainerdiv2nav {
+  margin-left: 20px;
+  margin-right: auto; /* Empurra os botões para a direita */
+}
+
+.heardercontainerdiv2nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.heardercontainerdiv2navlinkinicio,
+.heardercontainerdiv2navlinkcatalogo,
+.heardercontainerdiv2navlinkleadboard {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #8c92a4;
+  padding-bottom: 10px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.heardercontainerdiv2navlinkinicio:hover,
+.heardercontainerdiv2navlinkcatalogo:hover,
+.heardercontainerdiv2navlinkleadboard:hover {
+  text-decoration: underline; /* Coloca o sublinhado AO PASSAR O MOUSE */
+ 
+}
+
+/* Estilo automático do NavLink quando a rota está ativa */
+.heardercontainerdiv2nav a[aria-current="page"] {
+  color: #262938;
+  font-weight: 600;
+  border-bottom: 2px solid #8fa9c9;
+}
+
+/* =========================================
+   BOTÕES DA DIREITA
+   ========================================= */
+.heardercontainerdiv2butaoanunciar,
+.heardercontainerdiv2botaominhaconta,
+.heardercontainerdiv2botaocarrinho {
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: filter 0.2s ease, transform 0.1s ease;
+}
+
+.heardercontainerdiv2butaoanunciar:hover,
+.heardercontainerdiv2botaominhaconta:hover,
+.heardercontainerdiv2botaocarrinho:hover {
+
+  text-decoration: underline; /* Coloca o sublinhado AO PASSAR O MOUSE */
+    filter: brightness(0.96);
+}
+
+/* Botão 1: Anunciar jogo + (Azul claro) */
+.heardercontainerdiv2butaoanunciar {
+  background-color: #dce7f7;
+  color: #2c3545;
+  border: 1px solid #cbd9ee;
+}
+
+/* Botão 2: Minha conta (Branco com borda cinza) */
+.heardercontainerdiv2botaominhaconta {
+  background-color: #ffffff;
+  color: #2c3545;
+  border: 1px solid #e2e5ec;
+}
+
+/* Botão 3: Carrinho (2) (Rosa pastel claro) */
+.heardercontainerdiv2botaocarrinho {
+  background-color: #f4dce8;
+  color: #3b2d36;
+  border: 1px solid #ebd0de;
+}

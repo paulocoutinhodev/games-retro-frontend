@@ -1,0 +1,270 @@
+
+.containerMain {
+  min-height: 100vh;
+  background-color: #f4f6f9;
+  padding: 40px 48px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  color: #1e293b;
+  display: grid;
+  grid-template-columns: minmax(300px, 0.95fr) minmax(360px, 1.2fr);
+  gap: 56px;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.containerMain *,
+.containerMain *::before,
+.containerMain *::after {
+  box-sizing: border-box;
+}
+
+/* ================= DIV ESQUERDA ================= */
+.containerMainDivEsquerda {
+  display: flex;
+  flex-direction: column;
+}
+
+.containerMainDivEsquerdaTag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  margin: 0 0 18px;
+}
+
+.containerMainDivEsquerdaTitulo {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: #1e293b;
+  margin: 0 0 18px;
+}
+
+.containerMainDivEsquerdaSubtitulo {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #64748b;
+  margin: 0 0 28px;
+}
+
+.containerMainDivEsquerdaImagemBox {
+  width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  background-color: #e2e8f0;
+}
+
+.containerMainDivEsquerdaImagem {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.containerMainDivEsquerdaCardVerde {
+  background-color: #dcf2e7;
+  border: 1px solid #cbead9;
+  border-radius: 6px;
+  padding: 20px 22px;
+}
+
+.containerMainDivEsquerdaCardVerdeTag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  color: #475569;
+  margin: 0 0 10px;
+}
+
+.containerMainDivEsquerdaCardVerdeTexto {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #1e293b;
+  margin: 0;
+}
+
+/* ================= DIV DIREITA (FORMULÁRIO) ================= */
+.containerMainDivDireita {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.containerMainDivDireitaHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 34px;
+  background-color: #e5e9f0;
+  border-bottom: 1px solid #dce2ea;
+}
+
+.containerMainDivDireitaHeaderDot {
+  position: absolute;
+  left: 14px;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background-color: #ffffff;
+}
+
+.containerMainDivDireitaHeaderNome {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.containerMainDivDireitaForm {
+  padding: 28px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.containerMainDivDireitaFormTitulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.containerMainDivDireitaFormSubtitulo {
+  font-size: 12.5px;
+  color: #64748b;
+  margin: -8px 0 8px;
+}
+
+/* Botões superiores (Criar conta / Já tenho conta) */
+.containerMainDivDireitaFormTabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.containerMainDivDireitaFormTabAtiva {
+  background-color: #dceaff;
+  color: #1e293b;
+  border: 1px solid #cfe0fa;
+  border-radius: 4px;
+  padding: 11px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.containerMainDivDireitaFormTabInativa {
+  background-color: #ffffff;
+  color: #1e293b;
+  border: 1px solid #dbe2ea;
+  border-radius: 4px;
+  padding: 11px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Campos */
+.containerMainDivDireitaFormRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.containerMainDivDireitaFormCampo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.containerMainDivDireitaFormLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.containerMainDivDireitaFormInput,
+.containerMainDivDireitaFormSelect {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #1e293b;
+  font-family: inherit;
+  outline: none;
+}
+
+.containerMainDivDireitaFormInput::placeholder {
+  color: #94a3b8;
+}
+
+.containerMainDivDireitaFormSelect {
+  color: #64748b;
+  cursor: pointer;
+}
+
+.containerMainDivDireitaFormHint {
+  font-size: 11px;
+  color: #64748b;
+  margin: -6px 0 4px;
+}
+
+.containerMainDivDireitaFormCheck {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: #64748b;
+  margin: 4px 0 6px;
+  cursor: pointer;
+}
+
+.containerMainDivDireitaFormCheck input {
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  accent-color: #334155;
+}
+
+.containerMainDivDireitaFormBtnSubmit {
+  width: 100%;
+  background-color: #dceaff;
+  color: #1e293b;
+  border: 1px solid #cfe0fa;
+  border-radius: 4px;
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.containerMainDivDireitaFormRodape {
+  font-size: 11px;
+  color: #64748b;
+  margin: 8px 0 0;
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 900px) {
+  .containerMain {
+    grid-template-columns: 1fr;
+    padding: 24px 20px;
+    gap: 32px;
+  }
+
+  .containerMainDivDireitaFormRow {
+    grid-template-columns: 1fr;
+  }
+}

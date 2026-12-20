@@ -1,0 +1,394 @@
+
+.containerMain {
+  min-height: 100vh;
+  background-color: #f4f6f9;
+  padding: 28px 40px 48px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  color: #1f2937;
+  box-sizing: border-box;
+}
+
+.containerMain *,
+.containerMain *::before,
+.containerMain *::after {
+  box-sizing: border-box;
+}
+
+/* ================= DIV 1 (CABEÇALHO) ================= */
+.containerMainDiv1 {
+  max-width: 1120px;
+  margin: 0 auto 24px;
+}
+
+.containerMainDiv1Breadcrumb {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.containerMainDiv1Titulo {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e293b;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+}
+
+.containerMainDiv1Subtitulo {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* ================= DIV 2 (CONTEÚDO PRINCIPAL) ================= */
+.containerMainDiv2 {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.95fr) minmax(280px, 0.95fr);
+  gap: 28px;
+  align-items: start;
+}
+
+/* ================= DIV 2 ESQUERDA (FORM + FOOTER) ================= */
+.containerMainDiv2DivEsquerda {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.containerMainDiv2DivEsquerdaForm {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.containerMainDiv2DivEsquerdaFormHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 34px;
+  background-color: #e5e9f0;
+  border-bottom: 1px solid #dce2ea;
+}
+
+.containerMainDiv2DivEsquerdaFormHeaderDot {
+  position: absolute;
+  left: 14px;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background-color: #cbd5e1;
+}
+
+.containerMainDiv2DivEsquerdaFormHeaderNome {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.containerMainDiv2DivEsquerdaFormBody {
+  padding: 24px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.containerMainDiv2DivEsquerdaFormSecao {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.containerMainDiv2DivEsquerdaFormSecaoTitulo {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.containerMainDiv2DivEsquerdaFormSecaoDesc {
+  font-size: 12px;
+  color: #64748b;
+  margin: -4px 0 4px;
+}
+
+/* Upload de fotos */
+.containerMainDiv2DivEsquerdaFormUpload {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 26px;
+  border: 1.5px dashed #cbd5e1;
+  border-radius: 6px;
+  background-color: #fbfcfe;
+}
+
+.containerMainDiv2DivEsquerdaFormUploadInfo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.containerMainDiv2DivEsquerdaFormUploadIcon {
+  font-size: 24px;
+  color: #334155;
+  line-height: 1;
+}
+
+.containerMainDiv2DivEsquerdaFormUploadTitulo {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 2px;
+}
+
+.containerMainDiv2DivEsquerdaFormUploadSub {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0 0 8px;
+}
+
+.containerMainDiv2DivEsquerdaFormUploadHint {
+  font-size: 11px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.containerMainDiv2DivEsquerdaFormUploadBtn {
+  background-color: #e6f0ff;
+  color: #1e293b;
+  border: 1px solid #d0e2ff;
+  border-radius: 4px;
+  padding: 10px 18px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Campos do formulário */
+.containerMainDiv2DivEsquerdaFormRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.containerMainDiv2DivEsquerdaFormCampo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.containerMainDiv2DivEsquerdaFormLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.containerMainDiv2DivEsquerdaFormCheck {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+}
+
+.containerMainDiv2DivEsquerdaFormCheck input {
+  width: 14px;
+  height: 14px;
+  accent-color: #334155;
+  margin: 0;
+}
+
+.containerMainDiv2DivEsquerdaFormInput,
+.containerMainDiv2DivEsquerdaFormSelect,
+.containerMainDiv2DivEsquerdaFormTextarea {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #1e293b;
+  font-family: inherit;
+  outline: none;
+}
+
+.containerMainDiv2DivEsquerdaFormInput::placeholder,
+.containerMainDiv2DivEsquerdaFormTextarea::placeholder {
+  color: #94a3b8;
+}
+
+.containerMainDiv2DivEsquerdaFormSelect {
+  color: #64748b;
+  cursor: pointer;
+}
+
+.containerMainDiv2DivEsquerdaFormTextarea {
+  min-height: 76px;
+  resize: vertical;
+}
+
+.containerMainDiv2DivEsquerdaFormHint {
+  font-size: 11px;
+  color: #64748b;
+  margin: 2px 0 0;
+}
+
+/* Rodapé abaixo do card do formulário */
+.containerMainDiv2DivEsquerdaFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.containerMainDiv2DivEsquerdaFooterMsg {
+  font-size: 11.5px;
+  color: #64748b;
+  margin: 0;
+}
+
+.containerMainDiv2DivEsquerdaFooterAcoes {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.containerMainDiv2DivEsquerdaFooterBtnCancelar {
+  background-color: #ffffff;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 10px 24px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.containerMainDiv2DivEsquerdaFooterBtnPublicar {
+  background-color: #dbeafe;
+  color: #1e293b;
+  border: 1px solid #bfdbfe;
+  border-radius: 4px;
+  padding: 10px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= DIV 2 DIREITA (CARDS AZUL E VERDE) ================= */
+.containerMainDiv2DivDireita {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Card Azul */
+.containerMainDiv2DivDireitaDivAzul {
+  background-color: #dceaff;
+  border: 1px solid #cfe0fa;
+  border-radius: 6px;
+  padding: 24px 22px 28px;
+}
+
+.containerMainDiv2DivDireitaDivAzulTag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #475569;
+  margin: 0 0 14px;
+}
+
+.containerMainDiv2DivDireitaDivAzulTitulo {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #1e293b;
+  margin: 0 0 24px;
+}
+
+.containerMainDiv2DivDireitaDivAzulLista {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.containerMainDiv2DivDireitaDivAzulItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.containerMainDiv2DivDireitaDivAzulNum {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #64748b;
+  padding-top: 2px;
+}
+
+.containerMainDiv2DivDireitaDivAzulItemTitulo {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 3px;
+}
+
+.containerMainDiv2DivDireitaDivAzulItemDesc {
+  font-size: 11.5px;
+  color: #475569;
+  margin: 0;
+}
+
+/* Card Verde */
+.containerMainDiv2DivDireitaDivVerde {
+  background-color: #dcf2e7;
+  border: 1px solid #cbead9;
+  border-radius: 6px;
+  padding: 22px;
+}
+
+.containerMainDiv2DivDireitaDivVerdeTitulo {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.containerMainDiv2DivDireitaDivVerdeDesc {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #475569;
+  margin: 0;
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 900px) {
+  .containerMain {
+    padding: 20px 18px 36px;
+  }
+
+  .containerMainDiv2 {
+    grid-template-columns: 1fr;
+  }
+
+  .containerMainDiv2DivEsquerdaFormRow {
+    grid-template-columns: 1fr;
+  }
+
+  .containerMainDiv2DivEsquerdaFormUpload {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .containerMainDiv2DivEsquerdaFooter {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

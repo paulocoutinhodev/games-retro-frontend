@@ -1,0 +1,15 @@
+{
+  "usuarios": [
+    {
+      "id": "f2cf",
+      "nomeCompleto": "Paulo Victor ",
+      "apelido": "pvzin",
+      "telefone": "21999999999",
+      "email": "pv@gmail.com",
+      "senha": "React2018",
+      "cidade": "Niterói",
+      "estado": "RJ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

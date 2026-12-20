@@ -1,0 +1,211 @@
+/* Fundo escurecido do modal */
+.containerLogin {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+/* Janela branca central */
+.containerLoginJanela {
+  width: 100%;
+  max-width: 440px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.16);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+}
+
+/* Barra superior cinza */
+.containerLoginJanelaBarra {
+  position: relative;
+  height: 36px;
+  background-color: #e5e9f0;
+  border-bottom: 1px solid #dce2ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.containerLoginJanelaBarraTitulo {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.containerLoginJanelaBarraFechar {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  line-height: 1;
+  color: #475569;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+.containerLoginJanelaBarraFechar:hover {
+  background-color: #d7dde6;
+  color: #1e293b;
+}
+
+/* 1ª DIV: Topo */
+.containerLoginTopo {
+  padding: 24px 28px 0;
+}
+
+.containerLoginTopoTitulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  letter-spacing: -0.02em;
+  margin: 0 0 6px;
+}
+
+.containerLoginTopoSubtitulo {
+  font-size: 12.5px;
+  color: #64748b;
+  margin: 0 0 18px;
+}
+
+.containerLoginTopoBotoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.containerLoginTopoBtnCriar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #1e293b;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.containerLoginTopoBtnCriar:hover {
+  background-color: #f8fafc;
+}
+
+.containerLoginTopoBtnTenhoConta {
+  background-color: #dceaff;
+  border: 1px solid #cfe0fa;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1e293b;
+  cursor: default;
+}
+
+/* 2ª DIV: Formulário */
+.containerLoginConteudoForm {
+  padding: 20px 28px 0;
+}
+
+.containerLoginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.containerLoginFormCampo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.containerLoginFormLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.containerLoginFormInput {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #1e293b;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.containerLoginFormInput::placeholder {
+  color: #94a3b8;
+}
+
+.containerLoginFormInput:focus {
+  border-color: #93c5fd;
+}
+
+.containerLoginFormDica {
+  font-size: 11px;
+  color: #64748b;
+  margin: -6px 0 2px;
+}
+
+.containerLoginFormBtnEntrar {
+  width: 100%;
+  background-color: #dceaff;
+  color: #1e293b;
+  border: 1px solid #cfe0fa;
+  border-radius: 4px;
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.containerLoginFormBtnEntrar:hover {
+  background-color: #cfe1fc;
+}
+
+.containerLoginFormRodape {
+  font-size: 11.5px;
+  color: #64748b;
+  margin: 16px 0 0;
+}
+
+/* 3ª DIV: Card verde */
+.containerLoginCardVerde {
+  margin: 22px 28px 28px;
+  background-color: #dcf2e7;
+  border: 1px solid #cbead9;
+  border-radius: 6px;
+  padding: 18px 20px;
+}
+
+.containerLoginCardVerdeTag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  color: #475569;
+  margin: 0 0 8px;
+}
+
+.containerLoginCardVerdeTexto {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
